@@ -3,11 +3,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/release/python-380/)
 
-This repository contains the official source code for the paper **"HOPE at TSAR 2025 Shared Task: Balancing Control and Complexity in Readability-Controlled Text Simplification"** by Sujal Maharjan and Astha Shrestha.
-
-### Abstract
-
-This paper describes our submissions to the TSAR 2025 Shared Task on Readability-Controlled Text Simplification. We present a comparative study of three architectures: a rule-based `Baseline`, a heuristic-driven `Expert` system, and a zero-shot generative T5 `Pipeline` with a semantic guardrail. Our analysis of the official results shows a clear trade-off between the controllability of rule-based systems and the fluency of generative models. We detect that in this zero-shot instance, our simpler, confined systems achieved superior meaning preservation scores compared to the powerful but less predictable generative model.
 
 ## 1. Setup and Installation
 
